@@ -6,3 +6,6 @@ Course: Computer Software Fundamentals
 
 This is my first project using GitHub.
  github
+This project is created to understand version control using GitHub.
+I am learning how version control maintains project history.
+
